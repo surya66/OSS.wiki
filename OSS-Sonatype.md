@@ -1,0 +1,1 @@
+•	Online Training, Docs, and Support KB: https://my.sonatype.com/ •	Looking to get updates for known issues? Check out our Jira: https://issues.sonatype.com •	Have an idea to make Nexus better? We'd love to hear from you: https://ideas.sonatype.com
